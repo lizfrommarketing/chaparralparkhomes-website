@@ -648,3 +648,4 @@ details.faq-item > p { margin: 0 0 1.4rem; color: var(--muted); }
 
 /* Homepage: AVIF <picture> wrappers must not change layout (SEO, Dec 16 2026) */
 picture.fmt { display: contents; }
+.cf-status { color: #8a2a2a; }

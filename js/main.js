@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
 
   // Contact page: preselect the interest from ?interest=valuation|market-report|buy|sell|invest
-  // (the form itself is a Netlify Form that posts normally to thank-you.html)
+  // (the form itself is sent to Follow Up Boss through Web3Forms by js/contact-form.js)
   var interest = document.getElementById('interest');
   if (interest) {
     var wanted = (new URLSearchParams(window.location.search).get('interest') || '').toLowerCase();
