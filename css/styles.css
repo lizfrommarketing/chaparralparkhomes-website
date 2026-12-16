@@ -676,3 +676,4 @@ picture.fmt { display: contents; }
   .blog-optin-form { grid-template-columns: 1fr; }
   .blog-optin-submit .btn { width: 100%; }
 }
+.cf-status { color: #8a2a2a; }
