@@ -648,4 +648,32 @@ details.faq-item > p { margin: 0 0 1.4rem; color: var(--muted); }
 
 /* Homepage: AVIF <picture> wrappers must not change layout (SEO, Dec 16 2026) */
 picture.fmt { display: contents; }
+
+/* Blog opt-in block (draft, Dec 16 2026) */
+.blog-optin {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  margin: 2.25rem 0;
+}
+.blog-optin .blog-optin-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 0 0 .5rem;
+}
+.blog-optin .blog-optin-copy { margin: 0 0 1.1rem; }
+.blog-optin-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; align-items: end; }
+.blog-optin-optional { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.blog-optin-submit { grid-column: 1 / -1; }
+.blog-optin .blog-optin-status { font-size: .92rem; margin: 1rem 0 0; padding: .8rem 1rem; background: var(--white); border: 1px solid var(--gold); }
+.blog-optin .blog-optin-status.is-error { border-color: #b4453c; color: #8a2a2a; }
+.blog-optin .blog-optin-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 640px) {
+  .blog-optin-form { grid-template-columns: 1fr; }
+  .blog-optin-submit .btn { width: 100%; }
+}
 .cf-status { color: #8a2a2a; }
