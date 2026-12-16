@@ -311,11 +311,10 @@
       <!-- Opt-in copy: Blogger man primary copy, Dec 16 2026 -->
       <p class="blog-optin-title" id="blog-optin-title">Get my monthly desert yard and garden tips</p>
       <p class="blog-optin-copy">What to plant, prune and water each month in Scottsdale yards, sent to your inbox.</p>
-      <form class="blog-optin-form" name="blog-optin" method="POST" action="../thank-you.html" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="blog-optin-title">
-        <input type="hidden" name="form-name" value="blog-optin">
+      <form class="blog-optin-form" method="post" aria-labelledby="blog-optin-title">
         <input type="hidden" name="source" value="blog:when-to-plant-wildflower-seeds-in-arizona-85250">
         <input type="hidden" name="site" value="chaparralparkhomes.com">
-        <p class="hp"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <input type="checkbox" name="botcheck" class="blog-optin-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div>
           <label for="blog-optin-name">Name</label>
           <input type="text" id="blog-optin-name" name="name" autocomplete="name" required>
@@ -332,6 +331,7 @@
           <button type="submit" class="btn btn-primary">Send me tips</button>
         </div>
       </form>
+      <p class="blog-optin-status" role="status" aria-live="polite" hidden></p>
     </aside>
     <!-- BLOG OPT-IN END -->
 <hr class="divider">
@@ -482,6 +482,7 @@ Chaparral Park Resident &amp; 85250 Real Estate Expert</p>
   <a href="../contact.html?interest=valuation#contact-form" class="sb-primary">Free Valuation</a>
 </nav>
 
+<script src="../js/blog-optin.js" defer></script>
 <script src="../js/main.js" defer></script>
 </body>
 </html>
